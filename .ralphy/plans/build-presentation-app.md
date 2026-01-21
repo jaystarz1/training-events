@@ -147,7 +147,7 @@ Build an animated presentation app for a 2-hour "Build With Me" training session
 
 **Spreadsheets (Create via Google Sheets MCP):**
 
-- [ ] Create `nordic-financials-clean.xlsx` with 2 tabs:
+- [x] Create `nordic-financials-clean.xlsx` with 2 tabs:
   - Tab 1: "Nordic Construction Inc" (full version, company identified)
     - Balance Sheet (Assets, Liabilities, Equity)
     - Income Statement (3 years)
@@ -155,7 +155,7 @@ Build an animated presentation app for a 2-hour "Build With Me" training session
     - Healthy ratios, clean formatting
   - Tab 2: "De-identified" (same data, company = "ABC Construction")
 
-- [ ] Create `nordic-financials-wonky.xlsx` with 2 tabs:
+- [x] Create `nordic-financials-wonky.xlsx` with 2 tabs:
   - Tab 1: "Nordic Construction Inc" with intentional issues:
     - Mixed date formats (01/12/2025 vs 12/01/2025)
     - "Disputed Retainage" ($22,000) in scrolled Comment column
@@ -166,27 +166,33 @@ Build an animated presentation app for a 2-hour "Build With Me" training session
 
 **PDFs (Generate content as markdown, convert to PDF):**
 
-- [ ] `project-nordic-deep-research.pdf` (10-15 pages)
-- [ ] `nordic-intake-application.pdf` (2-3 pages)
-- [ ] `golden-cam-perfect-pass.pdf` (4-5 pages)
-- [ ] `golden-cam-hard-decline.pdf` (4-5 pages)
-- [ ] `internal-credit-policy.pdf` (3-4 pages)
-- [ ] `homework-prompt-patterns.pdf` (1 page)
+- [x] `project-nordic-deep-research.pdf` (10-15 pages)
+- [x] `nordic-intake-application.pdf` (2-3 pages)
+- [x] `golden-cam-perfect-pass.pdf` (4-5 pages)
+- [x] `golden-cam-hard-decline.pdf` (4-5 pages)
+- [x] `internal-credit-policy.pdf` (3-4 pages)
+- [x] `homework-prompt-patterns.pdf` (1 page)
 
 ### Verification
-- [ ] All spreadsheets open correctly in Excel/Sheets
-- [ ] Wonky spreadsheet has all intentional issues
-- [ ] All PDFs render correctly
-- [ ] Content is professional and realistic
+- [x] All spreadsheets open correctly in Excel/Sheets
+- [x] Wonky spreadsheet has all intentional issues
+- [x] All PDFs render correctly
+- [x] Content is professional and realistic
+
+### Google Sheet IDs (for reference)
+- **Nordic Financials (Clean):** `1QfI4lP89vehNBHRgjleiHhsa-WkJCQrMrGG3C-0JrNU`
+  - URL: https://docs.google.com/spreadsheets/d/1QfI4lP89vehNBHRgjleiHhsa-WkJCQrMrGG3C-0JrNU/edit
+- **Nordic Financials (Wonky):** `1sdlazkHGm_Zv3lHqnVJAkYCQAeW9If3HO7LG92CXTkM`
+  - URL: https://docs.google.com/spreadsheets/d/1sdlazkHGm_Zv3lHqnVJAkYCQAeW9If3HO7LG92CXTkM/edit
 
 ---
 
 ## Phase 7: Polish
 
 ### Tasks
-- [ ] Add CIC branding/logo placeholder
-- [ ] Responsive adjustments for presentation display
-- [ ] Test full presentation flow (all 26 slides)
+- [x] Add CIC branding/logo placeholder
+- [x] Responsive adjustments for presentation display
+- [x] Test full presentation flow (all 26 slides)
 - [ ] Create shareable Google Drive folder with all artifacts
 - [ ] Update resource links in app to point to Drive folder
 - [x] Add presenter mode toggle (shows notes)
