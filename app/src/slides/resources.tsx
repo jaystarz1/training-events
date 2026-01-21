@@ -19,7 +19,7 @@ export function ResourcesSlide() {
       <motion.h2
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        className="text-4xl font-bold mb-4"
+        className="text-2xl sm:text-3xl md:text-4xl font-bold mb-2 sm:mb-4"
       >
         Download Resources
       </motion.h2>
@@ -28,27 +28,27 @@ export function ResourcesSlide() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.1 }}
-        className="text-xl text-muted-foreground mb-8"
+        className="text-base sm:text-lg md:text-xl text-muted-foreground mb-4 sm:mb-6 md:mb-8"
       >
         All materials available in Google Drive
       </motion.p>
 
-      <div className="grid grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3 md:gap-4">
         {resources.map((resource, index) => (
           <motion.div
             key={resource.file}
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 + index * 0.05 }}
-            className="flex items-center gap-3 p-4 rounded-lg bg-muted hover:bg-muted/80 transition-colors cursor-pointer"
+            className="flex items-center gap-2 sm:gap-3 p-2 sm:p-3 md:p-4 rounded-lg bg-muted hover:bg-muted/80 transition-colors cursor-pointer"
           >
             {resource.type === 'spreadsheet' ? (
-              <FileSpreadsheet className="w-5 h-5 text-green-600 shrink-0" />
+              <FileSpreadsheet className="w-4 h-4 sm:w-5 sm:h-5 text-green-600 shrink-0" />
             ) : (
-              <FileText className="w-5 h-5 text-red-600 shrink-0" />
+              <FileText className="w-4 h-4 sm:w-5 sm:h-5 text-red-600 shrink-0" />
             )}
-            <span className="flex-1 text-sm font-medium">{resource.name}</span>
-            <Download className="w-4 h-4 text-muted-foreground" />
+            <span className="flex-1 text-xs sm:text-sm font-medium truncate">{resource.name}</span>
+            <Download className="w-3 h-3 sm:w-4 sm:h-4 text-muted-foreground shrink-0" />
           </motion.div>
         ))}
       </div>
@@ -57,11 +57,12 @@ export function ResourcesSlide() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.6 }}
-        className="mt-8 flex justify-center"
+        className="mt-4 sm:mt-6 md:mt-8 flex justify-center"
       >
-        <Button size="lg" className="gap-2">
+        <Button size="default" className="gap-2 text-sm sm:text-base">
           <ExternalLink className="w-4 h-4" />
-          Open Google Drive Folder
+          <span className="hidden sm:inline">Open Google Drive Folder</span>
+          <span className="sm:hidden">Open Drive</span>
         </Button>
       </motion.div>
     </div>

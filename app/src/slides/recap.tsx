@@ -14,7 +14,7 @@ export function RecapSlide() {
       <motion.h2
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        className="text-4xl font-bold mb-4"
+        className="text-2xl sm:text-3xl md:text-4xl font-bold mb-2 sm:mb-4"
       >
         What We Built Today
       </motion.h2>
@@ -23,23 +23,23 @@ export function RecapSlide() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.1 }}
-        className="text-xl text-muted-foreground mb-8"
+        className="text-base sm:text-lg md:text-xl text-muted-foreground mb-4 sm:mb-6 md:mb-8"
       >
         Your AI Credit Exoskeleton is ready
       </motion.p>
 
-      <div className="space-y-4 mb-8">
+      <div className="space-y-2 sm:space-y-3 md:space-y-4 mb-4 sm:mb-6 md:mb-8">
         {achievements.map((item, index) => (
           <motion.div
             key={index}
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.2 + index * 0.1 }}
-            className="flex items-center gap-4 p-4 rounded-lg bg-green-50 border border-green-200"
+            className="flex items-center gap-2 sm:gap-3 md:gap-4 p-2 sm:p-3 md:p-4 rounded-lg bg-green-50 border border-green-200"
           >
-            <CheckCircle className="w-6 h-6 text-green-600 shrink-0" />
-            <item.icon className="w-5 h-5 text-green-700" />
-            <span className="text-green-800 font-medium">{item.text}</span>
+            <CheckCircle className="w-5 h-5 sm:w-6 sm:h-6 text-green-600 shrink-0" />
+            <item.icon className="w-4 h-4 sm:w-5 sm:h-5 text-green-700 hidden sm:block" />
+            <span className="text-green-800 font-medium text-sm sm:text-base">{item.text}</span>
           </motion.div>
         ))}
       </div>
@@ -48,10 +48,10 @@ export function RecapSlide() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.7 }}
-        className="p-6 rounded-lg bg-purple-50 border border-purple-200"
+        className="p-4 sm:p-5 md:p-6 rounded-lg bg-purple-50 border border-purple-200"
       >
-        <h3 className="font-semibold text-purple-800 mb-2">Key Takeaways</h3>
-        <ul className="space-y-2 text-purple-700">
+        <h3 className="font-semibold text-purple-800 mb-2 text-sm sm:text-base">Key Takeaways</h3>
+        <ul className="space-y-1 sm:space-y-2 text-purple-700 text-sm sm:text-base">
           <li>• AI amplifies your expertise - it doesn't replace it</li>
           <li>• The quality of your documents determines the quality of AI output</li>
           <li>• Always verify - AI makes confident-sounding errors</li>

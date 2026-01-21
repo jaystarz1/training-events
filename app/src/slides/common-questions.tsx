@@ -33,22 +33,22 @@ export function CommonQuestionsSlide() {
       <motion.h2
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        className="text-4xl font-bold mb-8"
+        className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6 md:mb-8"
       >
         Common Questions
       </motion.h2>
 
-      <div className="grid grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 md:gap-6">
         {faqs.map((faq, index) => (
           <motion.div
             key={index}
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 * index }}
-            className="p-4 rounded-lg bg-muted"
+            className="p-3 sm:p-4 rounded-lg bg-muted"
           >
-            <h3 className="font-semibold mb-2 text-purple-600">{faq.q}</h3>
-            <p className="text-sm text-muted-foreground">{faq.a}</p>
+            <h3 className="font-semibold mb-1 sm:mb-2 text-purple-600 text-sm sm:text-base">{faq.q}</h3>
+            <p className="text-xs sm:text-sm text-muted-foreground">{faq.a}</p>
           </motion.div>
         ))}
       </div>
