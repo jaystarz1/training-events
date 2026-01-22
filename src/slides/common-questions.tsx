@@ -20,7 +20,7 @@ export function CommonQuestionsSlide() {
     },
     {
       q: 'Can it connect to our internal systems?',
-      a: 'Not directly - you upload documents. API integration is possible for developers.',
+      a: 'The $20/month plan can connect to local files via the Claude desktop app. API integration is possible for developers.',
     },
     {
       q: 'What about confidential client data?',
@@ -35,7 +35,7 @@ export function CommonQuestionsSlide() {
         animate={{ opacity: 1, y: 0 }}
         className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6 md:mb-8"
       >
-        Common Questions
+        FAQs
       </motion.h2>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 md:gap-6">
@@ -47,7 +47,7 @@ export function CommonQuestionsSlide() {
             transition={{ delay: 0.1 * index }}
             className="p-3 sm:p-4 rounded-lg bg-muted"
           >
-            <h3 className="font-semibold mb-1 sm:mb-2 text-purple-600 text-sm sm:text-base">{faq.q}</h3>
+            <h3 className="font-semibold mb-1 sm:mb-2 text-purple-600 dark:text-purple-400 text-sm sm:text-base">{faq.q}</h3>
             <p className="text-xs sm:text-sm text-muted-foreground">{faq.a}</p>
           </motion.div>
         ))}

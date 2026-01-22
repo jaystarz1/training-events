@@ -10,14 +10,16 @@ import { cn } from '@/lib/utils';
 
 interface PromptDisplayProps {
   prompts: Prompt[];
+  defaultCategory?: Prompt['category'];
   className?: string;
 }
 
 const categoryConfig = {
+  research: { label: 'Research', color: 'bg-cyan-100 text-cyan-800' },
   system: { label: 'System', color: 'bg-purple-100 text-purple-800' },
-  exploration: { label: 'Exploration', color: 'bg-blue-100 text-blue-800' },
+  exploration: { label: 'Explore', color: 'bg-blue-100 text-blue-800' },
   risk: { label: 'Risk', color: 'bg-red-100 text-red-800' },
-  comparison: { label: 'Comparison', color: 'bg-yellow-100 text-yellow-800' },
+  comparison: { label: 'Compare', color: 'bg-yellow-100 text-yellow-800' },
   output: { label: 'Output', color: 'bg-green-100 text-green-800' },
 };
 
@@ -62,8 +64,8 @@ function PromptCard({ prompt }: { prompt: Prompt }) {
   );
 }
 
-export function PromptDisplay({ prompts, className }: PromptDisplayProps) {
-  const categories = ['system', 'exploration', 'risk', 'comparison', 'output'] as const;
+export function PromptDisplay({ prompts, defaultCategory = 'exploration', className }: PromptDisplayProps) {
+  const categories = ['research', 'system', 'exploration', 'risk', 'comparison', 'output'] as const;
 
   const promptsByCategory = categories.reduce(
     (acc, category) => {
@@ -75,8 +77,8 @@ export function PromptDisplay({ prompts, className }: PromptDisplayProps) {
 
   return (
     <div className={cn('', className)}>
-      <Tabs defaultValue="exploration" className="w-full">
-        <TabsList className="grid w-full grid-cols-5">
+      <Tabs defaultValue={defaultCategory} key={defaultCategory} className="w-full">
+        <TabsList className="grid w-full grid-cols-3 h-auto gap-1">
           {categories.map((category) => (
             <TabsTrigger key={category} value={category} className="text-xs">
               {categoryConfig[category].label}

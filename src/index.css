@@ -100,7 +100,7 @@ body {
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
+  --muted-foreground: oklch(0.75 0 0);
   --accent: oklch(0.269 0 0);
   --accent-foreground: oklch(0.985 0 0);
   --destructive: oklch(0.704 0.191 22.216);
@@ -129,4 +129,59 @@ body {
   body {
     @apply bg-background text-foreground;
   }
+}
+
+/* Zoom-optimized font scaling for slide content */
+/* Research: 24-30pt body text, 60pt+ titles for Zoom screen share */
+/* Scaling: ~1.5x increase across all text sizes */
+
+.slide-content {
+  /* Base text size for slides */
+  font-size: 1.5rem; /* 24px - minimum for Zoom readability */
+  line-height: 1.4;
+}
+
+/* Override Tailwind text utilities within slides for Zoom readability */
+/* Original → Scaled (roughly 1.5-1.75x) */
+
+/* text-xs (12px) → 18px */
+.slide-content .text-xs { font-size: 1.125rem; }
+
+/* text-sm (14px) → 21px */
+.slide-content .text-sm { font-size: 1.3125rem; }
+
+/* text-base (16px) → 24px */
+.slide-content .text-base { font-size: 1.5rem; }
+
+/* text-lg (18px) → 27px */
+.slide-content .text-lg { font-size: 1.6875rem; }
+
+/* text-xl (20px) → 30px */
+.slide-content .text-xl { font-size: 1.875rem; }
+
+/* text-2xl (24px) → 36px */
+.slide-content .text-2xl { font-size: 2.25rem; }
+
+/* text-3xl (30px) → 45px */
+.slide-content .text-3xl { font-size: 2.8125rem; }
+
+/* text-4xl (36px) → 54px */
+.slide-content .text-4xl { font-size: 3.375rem; }
+
+/* text-5xl (48px) → 72px */
+.slide-content .text-5xl { font-size: 4.5rem; }
+
+/* text-6xl (60px) → 90px */
+.slide-content .text-6xl { font-size: 5.625rem; }
+
+/* Responsive scaling - even larger on big screens */
+@media (min-width: 1280px) {
+  .slide-content .text-xs { font-size: 1.25rem; }
+  .slide-content .text-sm { font-size: 1.5rem; }
+  .slide-content .text-base { font-size: 1.75rem; }
+  .slide-content .text-lg { font-size: 2rem; }
+  .slide-content .text-xl { font-size: 2.25rem; }
+  .slide-content .text-2xl { font-size: 2.625rem; }
+  .slide-content .text-3xl { font-size: 3.25rem; }
+  .slide-content .text-4xl { font-size: 4rem; }
 }

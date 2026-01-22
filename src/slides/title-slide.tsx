@@ -11,12 +11,12 @@ export function TitleSlide() {
         className="mb-4 sm:mb-8"
       >
         <div className="flex items-center justify-center gap-3 sm:gap-6 mb-4 sm:mb-6">
-          <div className="p-2 sm:p-4 rounded-full bg-blue-100">
-            <User className="w-8 h-8 sm:w-12 sm:h-12 text-blue-600" />
+          <div className="p-2 sm:p-4 rounded-full bg-blue-100 dark:bg-blue-900/30">
+            <User className="w-8 h-8 sm:w-12 sm:h-12 text-blue-600 dark:text-blue-400" />
           </div>
           <ArrowRight className="w-6 h-6 sm:w-8 sm:h-8 text-muted-foreground" />
-          <div className="p-2 sm:p-4 rounded-full bg-purple-100">
-            <Cpu className="w-8 h-8 sm:w-12 sm:h-12 text-purple-600" />
+          <div className="p-2 sm:p-4 rounded-full bg-purple-100 dark:bg-purple-900/30">
+            <Cpu className="w-8 h-8 sm:w-12 sm:h-12 text-purple-600 dark:text-purple-400" />
           </div>
         </div>
       </motion.div>
@@ -28,7 +28,7 @@ export function TitleSlide() {
         className="text-2xl sm:text-4xl md:text-5xl font-bold mb-2 sm:mb-4"
       >
         Building Your AI
-        <span className="text-purple-600"> Credit Exoskeleton</span>
+        <span className="text-purple-600 dark:text-purple-400"> Credit Framework</span>
       </motion.h1>
 
       <motion.p

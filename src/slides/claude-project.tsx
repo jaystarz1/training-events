@@ -19,7 +19,7 @@ export function ClaudeProjectSlide() {
           transition={{ delay: 0.2 }}
         >
           <h3 className="text-lg sm:text-xl md:text-2xl font-semibold mb-3 sm:mb-4 md:mb-6 flex items-center gap-2">
-            <FolderOpen className="w-5 h-5 sm:w-6 sm:h-6 text-purple-600" />
+            <FolderOpen className="w-5 h-5 sm:w-6 sm:h-6 text-purple-600 dark:text-purple-400" />
             A Living Database
           </h3>
           <ul className="space-y-2 sm:space-y-3 md:space-y-4 text-sm sm:text-base md:text-lg">
@@ -54,11 +54,11 @@ export function ClaudeProjectSlide() {
               <div className="truncate">├── nordic-intake-application.pdf</div>
               <div className="truncate">├── project-nordic-deep-research.pdf</div>
               <div className="truncate">├── nordic-financials-clean.xlsx</div>
-              <div className="truncate">├── nordic-financials-wonky.xlsx</div>
-              <div className="truncate">├── golden-cam-perfect-pass.pdf</div>
-              <div className="truncate">├── golden-cam-hard-decline.pdf</div>
+              <div className="truncate">├── nordic-financials-questionable.xlsx</div>
+              <div className="truncate">├── cam-example-approval.pdf</div>
+              <div className="truncate">├── cam-example-decline.pdf</div>
               <div className="truncate">├── internal-credit-policy.pdf</div>
-              <div className="text-purple-600 truncate">└── Project Instructions</div>
+              <div className="text-purple-600 dark:text-purple-400 truncate">└── Project Instructions</div>
             </div>
           </div>
         </motion.div>
@@ -68,9 +68,9 @@ export function ClaudeProjectSlide() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.6 }}
-        className="mt-4 sm:mt-6 md:mt-8 p-3 sm:p-4 rounded-lg bg-yellow-50 border border-yellow-200"
+        className="mt-4 sm:mt-6 md:mt-8 p-3 sm:p-4 rounded-lg bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-700"
       >
-        <p className="text-yellow-800 text-sm sm:text-base">
+        <p className="text-yellow-800 dark:text-yellow-200 text-sm sm:text-base">
           <strong>Key insight:</strong> The Project Instructions are the "brain" -
           they tell Claude how to use all the uploaded documents.
         </p>

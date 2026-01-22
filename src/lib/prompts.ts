@@ -1,6 +1,27 @@
 import type { Prompt } from './types';
 
 export const prompts: Prompt[] = [
+  // Deep Research
+  {
+    id: 'deep-research-1',
+    title: 'Deep Research Prompt',
+    category: 'research',
+    content: `Conduct deep research on [COMPANY NAME], a [INDUSTRY] company applying for credit.
+
+Research the following areas:
+1. Company background, history, and ownership structure
+2. Key executives and their professional history
+3. Industry trends and market position
+4. Recent news, press releases, and public filings
+5. Competitors and competitive landscape
+6. Any legal issues, liens, or regulatory concerns
+7. Economic factors affecting their region/industry
+
+Compile your findings into a comprehensive research document that a credit analyst can use to supplement the application materials.
+
+Format with clear sections and cite sources where possible.`,
+  },
+
   // System Instruction Generator
   {
     id: 'system-1',
@@ -11,7 +32,7 @@ export const prompts: Prompt[] = [
 The system instruction should:
 1. Define your role as a credit analyst assistant
 2. Reference the internal credit policy for decision criteria
-3. Use the golden CAM examples as output format templates
+3. Use the CAM examples as output format templates
 4. Specify the analysis framework from the research document
 
 Output only the system instruction text, ready to paste into Project Instructions.`,
@@ -96,9 +117,9 @@ Output only the system instruction text, ready to paste into Project Instruction
   },
   {
     id: 'compare-3',
-    title: 'Golden Example Comparison',
+    title: 'Example Comparison',
     category: 'comparison',
-    content: 'How does this applicant compare to the "Blue Chip Construction" example in our golden CAMs?',
+    content: 'How does this applicant compare to the "Blue Chip Construction" example in our example CAMs?',
   },
 
   // Output Generation
@@ -106,7 +127,7 @@ Output only the system instruction text, ready to paste into Project Instruction
     id: 'output-1',
     title: 'Generate CAM',
     category: 'output',
-    content: 'Generate a Credit Analysis Memo (CAM) for Nordic Construction following the format in our golden examples. Include your recommendation with supporting rationale.',
+    content: 'Generate a Credit Analysis Memo (CAM) for Nordic Construction following the format in our examples. Include your recommendation with supporting rationale.',
   },
   {
     id: 'output-2',

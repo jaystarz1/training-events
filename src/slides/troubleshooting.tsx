@@ -19,24 +19,24 @@ export function TroubleshootingSlide() {
           transition={{ delay: 0.2 }}
         >
           <h3 className="text-base sm:text-lg md:text-xl font-semibold mb-2 sm:mb-3 md:mb-4 flex items-center gap-2">
-            <AlertTriangle className="w-4 h-4 sm:w-5 sm:h-5 text-yellow-600" />
+            <AlertTriangle className="w-4 h-4 sm:w-5 sm:h-5 text-yellow-600 dark:text-yellow-400" />
             Signs of Hallucination
           </h3>
           <ul className="space-y-2 sm:space-y-3 text-sm sm:text-base">
             <li className="flex items-start gap-2">
-              <span className="text-yellow-600">!</span>
+              <span className="text-yellow-600 dark:text-yellow-400">!</span>
               <span>Confident statements about numbers not in your docs</span>
             </li>
             <li className="flex items-start gap-2">
-              <span className="text-yellow-600">!</span>
+              <span className="text-yellow-600 dark:text-yellow-400">!</span>
               <span>Industry "facts" that feel generic or off</span>
             </li>
             <li className="flex items-start gap-2">
-              <span className="text-yellow-600">!</span>
+              <span className="text-yellow-600 dark:text-yellow-400">!</span>
               <span>Names or dates that don't match your files</span>
             </li>
             <li className="flex items-start gap-2">
-              <span className="text-yellow-600">!</span>
+              <span className="text-yellow-600 dark:text-yellow-400">!</span>
               <span>Recommendations without citing your documents</span>
             </li>
           </ul>
@@ -48,24 +48,24 @@ export function TroubleshootingSlide() {
           transition={{ delay: 0.4 }}
         >
           <h3 className="text-base sm:text-lg md:text-xl font-semibold mb-2 sm:mb-3 md:mb-4 flex items-center gap-2">
-            <CheckCircle className="w-4 h-4 sm:w-5 sm:h-5 text-green-600" />
+            <CheckCircle className="w-4 h-4 sm:w-5 sm:h-5 text-green-600 dark:text-green-400" />
             How to Fix It
           </h3>
           <ul className="space-y-2 sm:space-y-3 text-sm sm:text-base">
             <li className="flex items-start gap-2">
-              <RefreshCw className="w-4 h-4 text-green-600 mt-0.5 sm:mt-1 shrink-0" />
+              <RefreshCw className="w-4 h-4 text-green-600 dark:text-green-400 mt-0.5 sm:mt-1 shrink-0" />
               <span><strong>Regenerate:</strong> Click regenerate for a fresh response</span>
             </li>
             <li className="flex items-start gap-2">
-              <FileQuestion className="w-4 h-4 text-green-600 mt-0.5 sm:mt-1 shrink-0" />
+              <FileQuestion className="w-4 h-4 text-green-600 dark:text-green-400 mt-0.5 sm:mt-1 shrink-0" />
               <span><strong>Cite sources:</strong> Ask "Show me where in the documents you found this"</span>
             </li>
             <li className="flex items-start gap-2">
-              <RefreshCw className="w-4 h-4 text-green-600 mt-0.5 sm:mt-1 shrink-0" />
+              <RefreshCw className="w-4 h-4 text-green-600 dark:text-green-400 mt-0.5 sm:mt-1 shrink-0" />
               <span><strong>Be specific:</strong> Re-ask with more constraints</span>
             </li>
             <li className="flex items-start gap-2">
-              <FileQuestion className="w-4 h-4 text-green-600 mt-0.5 sm:mt-1 shrink-0" />
+              <FileQuestion className="w-4 h-4 text-green-600 dark:text-green-400 mt-0.5 sm:mt-1 shrink-0" />
               <span><strong>Challenge:</strong> "Are you sure? Double-check the financials."</span>
             </li>
           </ul>
@@ -76,9 +76,9 @@ export function TroubleshootingSlide() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.6 }}
-        className="mt-4 sm:mt-6 md:mt-8 p-3 sm:p-4 rounded-lg bg-blue-50 border border-blue-200"
+        className="mt-4 sm:mt-6 md:mt-8 p-3 sm:p-4 rounded-lg bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800"
       >
-        <p className="text-blue-800 text-sm sm:text-base">
+        <p className="text-blue-800 dark:text-blue-200 text-sm sm:text-base">
           <strong>Remember:</strong> AI makes confident-sounding errors.
           Your expertise is the verification layer.
         </p>

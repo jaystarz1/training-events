@@ -55,10 +55,24 @@ The "exoskeleton" metaphor frames AI as:
 ```
 event-1-credit-exoskeleton/
 ├── CLAUDE.md           # This file
-├── slides/             # Presentation materials
-├── exercises/          # Hands-on practice scenarios
-├── handouts/           # Participant takeaways
-└── facilitator/        # Facilitator notes and answers
+├── package.json        # Dependencies
+├── src/                # React presentation app
+│   ├── App.tsx
+│   ├── components/
+│   ├── slides/
+│   └── lib/
+├── public/             # Static assets
+├── artifacts/          # Supporting materials
+│   ├── pdfs/           # PDF documents
+│   └── spreadsheets/   # Sample data files
+└── .ralphy/            # Autonomous execution config
+```
+
+## Quick Start
+
+```bash
+npm install
+npm run dev
 ```
 
 ## Key Messages for Participants

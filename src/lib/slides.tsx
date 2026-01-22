@@ -6,21 +6,22 @@ import { FrameworkSlide } from '@/slides/framework';
 import { ClaudeProjectSlide } from '@/slides/claude-project';
 import { BuildProcessSlide } from '@/slides/build-process';
 import { KeyMessageSlide } from '@/slides/key-message';
+import { ScenarioSlide } from '@/slides/scenario-slide';
 import { ResourcesSlide } from '@/slides/resources';
 import { StepSlide } from '@/slides/step-slide';
 import { ExpertVsNonExpertSlide } from '@/slides/expert-vs-non-expert';
-import { YourTurnSlide } from '@/slides/your-turn';
 import { CommonQuestionsSlide } from '@/slides/common-questions';
 import { TroubleshootingSlide } from '@/slides/troubleshooting';
 import { RecapSlide } from '@/slides/recap';
 import { HomeworkSlide } from '@/slides/homework';
 import { QASlide } from '@/slides/qa-slide';
+import { getPromptById } from './prompts';
 
 export const slides: Slide[] = [
   // Section 1: Intro (5 min, 3 slides)
   {
     id: 1,
-    title: 'Building Your AI Credit Exoskeleton',
+    title: 'Building Your AI Credit Framework',
     section: 'intro',
     duration: 2,
     content: <TitleSlide />,
@@ -50,7 +51,7 @@ export const slides: Slide[] = [
     section: 'framework',
     duration: 2,
     content: <FrameworkSlide />,
-    notes: 'Core concept: Your expertise + AI workflow = Exoskeleton',
+    notes: 'Core concept: Your expertise + AI workflow = Framework',
   },
   {
     id: 5,
@@ -78,6 +79,14 @@ export const slides: Slide[] = [
   },
   {
     id: 8,
+    title: 'Our Scenario',
+    section: 'framework',
+    duration: 2,
+    content: <ScenarioSlide />,
+    notes: 'Introduce the Nordic Industries case study. All fictional documents.',
+  },
+  {
+    id: 9,
     title: 'Resources Download',
     section: 'framework',
     duration: 1,
@@ -87,7 +96,7 @@ export const slides: Slide[] = [
 
   // Section 3: Build With Me (75 min, 15 slides)
   {
-    id: 9,
+    id: 10,
     title: 'Step 1: Create the Project',
     section: 'build',
     duration: 5,
@@ -95,92 +104,105 @@ export const slides: Slide[] = [
     notes: 'Walk through project creation in Claude.ai',
   },
   {
-    id: 10,
+    id: 11,
     title: 'Step 2: Add the Intake',
     section: 'build',
     duration: 5,
-    content: <StepSlide step={2} title="Add the Intake Application" description="Upload the Nordic credit application" />,
+    content: <StepSlide step={2} title="Add the Intake Application" description="Upload the Nordic credit application" resources={[
+      { name: 'Credit Application', url: 'https://docs.google.com/document/d/11B46cAJyYGke6CLiOP9J29peTE1-h5Pas-YOMqxqtU0/edit', type: 'doc' }
+    ]} />,
     notes: 'Upload nordic-intake-application.pdf',
   },
   {
-    id: 11,
+    id: 12,
     title: 'Step 3: Add Research Document',
     section: 'build',
     duration: 5,
-    content: <StepSlide step={3} title="Add the Research Document" description="Upload the deep research PDF" />,
-    notes: 'Upload project-nordic-deep-research.pdf',
-  },
-  {
-    id: 12,
-    title: 'Step 4: Add Financials (Clean)',
-    section: 'build',
-    duration: 5,
-    content: <StepSlide step={4} title="Add Clean Financials" description="Upload the first spreadsheet" />,
-    notes: 'Upload nordic-financials-clean.xlsx',
+    content: <StepSlide step={3} title="Add the Research Document" description="Deep Research is an AI feature that searches the web, analyzes sources, and compiles comprehensive background on a company. Use the prompt below to generate one, then upload it to your project." resources={[
+      { name: 'Deep Research Document', url: 'https://docs.google.com/document/d/1xfpINf-MNoC5jOpcjKZTqfDA5GQ1NSzt3TY04PNaSeE/edit', type: 'doc' }
+    ]} prompts={[getPromptById('deep-research-1')!]} />,
+    notes: 'Explain Deep Research feature - AI searches web and compiles background. Upload project-nordic-deep-research.pdf',
+    prompts: ['deep-research-1'],
   },
   {
     id: 13,
-    title: 'Step 5: Add Golden Examples',
+    title: 'Step 4: Add Financials (Clean)',
     section: 'build',
     duration: 5,
-    content: <StepSlide step={5} title="Add Golden CAM Examples" description="Upload the example CAMs and policy" />,
-    notes: 'Upload golden-cam-perfect-pass.pdf, golden-cam-hard-decline.pdf, internal-credit-policy.pdf',
+    content: <StepSlide step={4} title="Add Clean Financials" description="Upload the first spreadsheet" resources={[
+      { name: 'Nordic Financials (Clean)', url: 'https://docs.google.com/spreadsheets/d/1_--ElRmeznb06LdsmQiLDu1gEntj_mx3gA-uesG7w8g/edit', type: 'spreadsheet' }
+    ]} />,
+    notes: 'Upload nordic-financials-clean.xlsx',
   },
   {
     id: 14,
-    title: 'Step 6: Generate System Instruction',
+    title: 'Step 5: Add CAM Examples',
     section: 'build',
-    duration: 10,
-    content: <StepSlide step={6} title="Generate System Instruction" description="THE KEY PROMPT - Have AI write its own instructions" />,
-    prompts: ['system-1'],
-    notes: 'This is the magic step. Use the system instruction generator prompt.',
+    duration: 5,
+    content: <StepSlide step={5} title="Add CAM Examples" description="Upload the example CAMs and policy" resources={[
+      { name: 'CAM Example - Approval', url: 'https://docs.google.com/document/d/1VL8jEN6HqDpvQpYp9ZuGE7C22kyecbSNPSKlL9V0KOI/edit', type: 'doc' },
+      { name: 'CAM Example - Decline', url: 'https://docs.google.com/document/d/1-iScHUrbs5pzjZqPUBGibAU6xWOybl6DzZVwYJlm-XU/edit', type: 'doc' },
+      { name: 'Internal Credit Policy', url: 'https://docs.google.com/document/d/1nwiCCcVxRj-84PnTEBglVTLyFqaI5iBajZ-DJ5ggncs/edit', type: 'doc' }
+    ]} />,
+    notes: 'Upload cam-example-approval.pdf, cam-example-decline.pdf, internal-credit-policy.pdf',
   },
   {
     id: 15,
-    title: 'Step 7: Test - Explain the Business',
+    title: 'Step 6: Generate System Instruction',
     section: 'build',
-    duration: 5,
-    content: <StepSlide step={7} title="Test: Explain the Business" description="First exploration query" />,
-    prompts: ['explore-1', 'explore-2'],
-    notes: 'Run exploration queries to verify the project understands the applicant.',
+    duration: 10,
+    content: <StepSlide step={6} title="Generate System Instruction" description="THE KEY PROMPT - Have AI write its own instructions" prompts={[getPromptById('system-1')!]} />,
+    notes: 'This is the magic step. Use the system instruction generator prompt.',
+    prompts: ['system-1'],
   },
   {
     id: 16,
-    title: 'Step 8: Test - What Risks Do You See?',
+    title: 'Step 7: Test - Explain the Business',
     section: 'build',
     duration: 5,
-    content: <StepSlide step={8} title="Test: Risk Assessment" description="Ask about credit risks" />,
-    prompts: ['risk-1', 'risk-2'],
-    notes: 'Demonstrate risk assessment queries.',
+    content: <StepSlide step={7} title="Test: Explain the Business" description="First exploration query" prompts={[getPromptById('explore-1')!, getPromptById('explore-2')!]} />,
+    notes: 'Run exploration queries to verify the project understands the applicant.',
+    prompts: ['explore-1', 'explore-2'],
   },
   {
     id: 17,
-    title: 'Step 9: Add Wonky Financials',
+    title: 'Step 8: Test - What Risks Do You See?',
     section: 'build',
     duration: 5,
-    content: <StepSlide step={9} title="Add Problematic Financials" description="Upload the second spreadsheet with issues" />,
-    notes: 'Upload nordic-financials-wonky.xlsx - explain the intentional issues.',
+    content: <StepSlide step={8} title="Test: Risk Assessment" description="Ask about credit risks" prompts={[getPromptById('risk-1')!, getPromptById('risk-2')!]} />,
+    notes: 'Demonstrate risk assessment queries.',
+    prompts: ['risk-1', 'risk-2'],
   },
   {
     id: 18,
-    title: 'Step 10: Test - What Changed?',
+    title: 'Step 9: Add Questionable Financials',
     section: 'build',
     duration: 5,
-    content: <StepSlide step={10} title="Test: Compare Financials" description="Ask AI to identify differences" />,
-    prompts: ['compare-1', 'compare-2'],
-    notes: 'This demonstrates the comparison capability.',
+    content: <StepSlide step={9} title="Add Problematic Financials" description="Upload the second spreadsheet with issues" resources={[
+      { name: 'Nordic Financials (Questionable)', url: 'https://docs.google.com/spreadsheets/d/1RM9PY0VpXFiBU4TBXSgWd4kF-nTjbKj738GzzJuNZ30/edit', type: 'spreadsheet' }
+    ]} />,
+    notes: 'Upload nordic-financials-questionable.xlsx - explain the intentional issues.',
   },
   {
     id: 19,
-    title: 'Step 11: Generate CAM Output',
+    title: 'Step 10: Test - What Changed?',
     section: 'build',
-    duration: 10,
-    content: <StepSlide step={11} title="Generate the CAM" description="Produce the final deliverable" />,
-    prompts: ['output-1'],
-    notes: 'Generate the Credit Analysis Memo. Review the output with participants.',
+    duration: 5,
+    content: <StepSlide step={10} title="Test: Compare Financials" description="Ask AI to identify differences" prompts={[getPromptById('compare-1')!, getPromptById('compare-2')!]} />,
+    notes: 'This demonstrates the comparison capability.',
+    prompts: ['compare-1', 'compare-2'],
   },
   {
     id: 20,
+    title: 'Step 11: Generate CAM Output',
+    section: 'build',
+    duration: 10,
+    content: <StepSlide step={11} title="Generate the CAM" description="Produce the final deliverable" prompts={[getPromptById('output-1')!]} />,
+    notes: 'Generate the Credit Analysis Memo. Review the output with participants.',
+    prompts: ['output-1'],
+  },
+  {
+    id: 21,
     title: 'Domain Expert vs Non-Expert',
     section: 'build',
     duration: 5,
@@ -188,16 +210,8 @@ export const slides: Slide[] = [
     notes: 'Show how a credit expert would interpret vs someone without expertise.',
   },
   {
-    id: 21,
-    title: 'Your Turn',
-    section: 'build',
-    duration: 5,
-    content: <YourTurnSlide />,
-    notes: 'Let participants start replicating. Walk around to help.',
-  },
-  {
     id: 22,
-    title: 'Common Questions',
+    title: 'FAQs',
     section: 'build',
     duration: 3,
     content: <CommonQuestionsSlide />,

@@ -24,7 +24,7 @@ export function SlideContainer({
         exit={{ opacity: 0, x: -50 }}
         transition={{ duration: 0.3, ease: 'easeInOut' }}
         className={cn(
-          'flex-1 flex flex-col p-4 sm:p-6 md:p-8 overflow-auto',
+          'slide-content flex-1 flex flex-col p-4 sm:p-6 md:p-8 lg:p-12 overflow-auto min-h-0',
           className
         )}
         data-section={section}

@@ -13,7 +13,7 @@ export interface Slide {
 export interface Prompt {
   id: string;
   title: string;
-  category: 'system' | 'exploration' | 'risk' | 'comparison' | 'output';
+  category: 'research' | 'system' | 'exploration' | 'risk' | 'comparison' | 'output';
   content: string;
 }
 

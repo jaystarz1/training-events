@@ -9,12 +9,12 @@ export function KeyMessageSlide() {
         animate={{ opacity: 1, scale: 1 }}
         className="max-w-3xl"
       >
-        <Quote className="w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16 text-purple-300 mx-auto mb-4 sm:mb-6 md:mb-8" />
+        <Quote className="w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16 text-purple-300 dark:text-purple-600 mx-auto mb-4 sm:mb-6 md:mb-8" />
 
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6 md:mb-8 leading-tight">
-          Watch my <span className="text-purple-600">framework</span>,
+          Watch my <span className="text-purple-600 dark:text-purple-400">framework</span>,
           <br />
-          adapt it for <span className="text-blue-600">your expertise</span>.
+          adapt it for <span className="text-blue-600 dark:text-blue-400">your expertise</span>.
         </h2>
 
         <motion.div

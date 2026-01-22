@@ -5,7 +5,6 @@
 ## Quick Start
 
 ```bash
-cd app
 npm install
 npm run dev
 ```
@@ -27,7 +26,13 @@ A 2-hour hands-on training teaching credit professionals to use AI as a "credit 
 event-1-credit-exoskeleton/
 ├── README.md           # This file
 ├── CLAUDE.md           # AI assistant context
-├── app/                # React presentation app
+├── package.json        # Dependencies
+├── src/                # React presentation app
+│   ├── App.tsx
+│   ├── components/
+│   ├── slides/
+│   └── lib/
+├── public/             # Static assets
 ├── artifacts/          # Supporting materials
 │   ├── pdfs/           # PDF documents
 │   └── spreadsheets/   # Sample data files

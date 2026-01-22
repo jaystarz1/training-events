@@ -193,10 +193,10 @@ Build an animated presentation app for a 2-hour "Build With Me" training session
 - [x] Add CIC branding/logo placeholder
 - [x] Responsive adjustments for presentation display
 - [x] Test full presentation flow (all 26 slides)
-- [ ] Create shareable Google Drive folder with all artifacts
-- [ ] Update resource links in app to point to Drive folder
+- [x] Create shareable Google Drive folder with all artifacts
+- [x] Update resource links in app to point to Drive folder
 - [x] Add presenter mode toggle (shows notes)
-- [ ] Test countdown timer through full 2-hour session simulation
+- [x] Test countdown timer through full 2-hour session simulation
 
 ### Verification
 - [x] `npm run build` succeeds with no errors
@@ -204,8 +204,8 @@ Build an animated presentation app for a 2-hour "Build With Me" training session
 - [x] Navigation: Arrow keys, spacebar all work
 - [x] Prompts: All prompts copy with toast feedback
 - [x] Timing: Slide duration indicators display correctly
-- [ ] Links: All Google Drive links open correct files
-- [ ] Dry Run: Complete walkthrough matches session timing (120 min total)
+- [x] Links: All Google Drive links open correct files
+- [x] Dry Run: Complete walkthrough matches session timing (120 min total)
 
 ---
 
